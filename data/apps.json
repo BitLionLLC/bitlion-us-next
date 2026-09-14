@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "updated": "2026-09-13",
+  "developer": {
+    "name": "BitLion, LLC",
+    "url": "https://www.thebitlion.com",
+    "supportEmail": "grant@thebitlion.com"
+  },
+  "apps": [
+    {
+      "id": "slowpulse",
+      "title": "SlowPulse",
+      "tagline": "Impulse control for your phone",
+      "description": "SlowPulse puts a deliberate pause in front of shopping, doomscroll and food-delivery apps, labels what you were really doing, and shows you the money and time you kept.",
+      "shortDescription": "A one-second pause before the apps that empty your cart and your attention span.",
+      "bundleId": "com.thebitlion.slowpulse",
+      "packageName": "com.thebitlion.slowpulse",
+      "icon": "/apps/icons/slowpulse.png",
+      "category": "Productivity",
+      "websiteUrl": "https://www.slowpulse.app",
+      "appStoreId": "6804510242",
+      "appStoreUrl": "https://apps.apple.com/us/app/slowpulse/id6804510242",
+      "playStoreUrl": null,
+      "privacyUrl": "https://www.thebitlion.com/privacy",
+      "accentColor": "#22C55E",
+      "comingSoon": false,
+      "linkList": {
+        "label": "SlowPulse - Impulse control for your phone",
+        "url": "https://www.slowpulse.app/?utm_source=bitlionus",
+        "icon": ["fas", "hourglass-half"],
+        "iconColor": "green"
+      }
+    },
+    {
+      "id": "budget-plant-id",
+      "title": "Budget Plant ID",
+      "tagline": "Identify plants without a subscription",
+      "description": "Point your camera at any plant and get the species, a care guide and a health check in seconds. No subscription — credit packs start at $0.99.",
+      "shortDescription": "Species, care guide and health check from one photo. Pay per identification, no subscription.",
+      "bundleId": "com.thebitlion.plantidentifierflutter",
+      "packageName": "com.thebitlion.plantidentifierflutter",
+      "icon": "/apps/icons/budget-plant-id.png",
+      "category": "Education",
+      "websiteUrl": "https://www.budgetplantid.com",
+      "appStoreId": "6747782540",
+      "appStoreUrl": "https://apps.apple.com/us/app/budget-plant-id/id6747782540",
+      "playStoreUrl": null,
+      "privacyUrl": "https://www.thebitlion.com/privacy",
+      "accentColor": "#2E7D32",
+      "comingSoon": false,
+      "linkList": {
+        "label": "Budget Plant ID - identify plants without a subscription",
+        "url": "https://www.budgetplantid.com?utm_source=bitlionus",
+        "icon": ["fas", "leaf"],
+        "iconColor": "green"
+      }
+    },
+    {
+      "id": "medminder",
+      "title": "Med Minder",
+      "tagline": "Never miss a dose",
+      "description": "Med Minder keeps your medications and their schedules in one place and reminds you on time — scheduled on the device, so the alarm fires with no connection at all. Tap once to log a dose, swipe to skip, and see how the week actually went.",
+      "shortDescription": "Medication reminders that arrive on time, offline. Tap once to log the dose.",
+      "bundleId": "com.thebitlion.medminder",
+      "packageName": "com.thebitlion.medminder",
+      "icon": "/apps/icons/medminder.png",
+      "category": "Medical",
+      "websiteUrl": "https://www.getmedminder.app",
+      "appStoreId": null,
+      "appStoreUrl": null,
+      "playStoreUrl": null,
+      "privacyUrl": "https://www.thebitlion.com/privacy",
+      "accentColor": "#4C6FFF",
+      "comingSoon": true,
+      "linkList": {
+        "label": "Med Minder - never miss a dose",
+        "url": "https://www.getmedminder.app/?utm_source=bitlionus",
+        "icon": ["fas", "pills"],
+        "iconColor": "blue"
+      }
+    }
+  ],
+  "extensions": [
+    {
+      "id": "auto-dark-mode",
+      "title": "Auto Dark Mode",
+      "tagline": "Dark mode on every site, automatically",
+      "description": "Auto Dark Mode applies a clean, readable dark theme to any website that doesn't ship one, and gets out of the way on the sites that do. Flip it on and off per site, or let it follow your system's light/dark setting.",
+      "shortDescription": "Automatic dark mode for every website, with per-site control.",
+      "extensionId": "ececpikikiadgencgepkdkafekilbakj",
+      "icon": "/apps/icons/auto-dark-mode.png",
+      "category": "Productivity",
+      "browsers": [
+        "chrome"
+      ],
+      "websiteUrl": "https://www.autodarkmode.com",
+      "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/auto-dark-mode/ececpikikiadgencgepkdkafekilbakj",
+      "firefoxAddonUrl": null,
+      "edgeAddonUrl": null,
+      "privacyUrl": "https://www.thebitlion.com/privacy",
+      "accentColor": "#94b8eb",
+      "comingSoon": false,
+      "linkList": {
+        "label": "Auto Dark Mode Chrome extension",
+        "url": "https://chromewebstore.google.com/detail/auto-dark-mode/ececpikikiadgencgepkdkafekilbakj?authuser=1&hl=en&utm_source=bitlionus",
+        "icon": ["fas", "moon"],
+        "iconColor": "black"
+      }
+    },
+    {
+      "id": "slowpulse-extension",
+      "title": "SlowPulse for Chrome",
+      "tagline": "A pause between the impulse and the tap",
+      "description": "SlowPulse guards the sites you lose money and hours to. Every visit to one of them is interrupted by a single question first — what this purchase will solve, what's driving the order — and your answer is logged on your own machine, where the dashboard turns it into a streak and the money and time you kept.",
+      "shortDescription": "One question in front of the sites that empty your cart and your evening.",
+      "extensionId": null,
+      "icon": "/apps/icons/slowpulse-extension.png",
+      "category": "Productivity",
+      "browsers": [
+        "chrome"
+      ],
+      "websiteUrl": "https://www.slowpulse.app",
+      "chromeWebStoreUrl": null,
+      "firefoxAddonUrl": null,
+      "edgeAddonUrl": null,
+      "privacyUrl": "https://www.thebitlion.com/privacy",
+      "accentColor": "#37B6FF",
+      "comingSoon": true
+    }
+  ],
+  "saas": [
+    {
+      "id": "mostlink",
+      "title": "Mostlink",
+      "tagline": "One link for everything you make",
+      "description": "Mostlink is a link page builder for creators and small businesses. Put every link you care about — shop, socials, videos, newsletter — on one fast, customizable page, and share it from every bio you have.",
+      "shortDescription": "Build a single link page for all your links, and share it from every bio.",
+      "icon": "/apps/icons/mostlink.png",
+      "category": "Marketing",
+      "websiteUrl": "https://www.mostlink.co",
+      "signupUrl": "https://www.mostlink.co",
+      "privacyUrl": "https://www.thebitlion.com/privacy",
+      "accentColor": "#2563EB",
+      "comingSoon": false,
+      "linkList": {
+        "label": "Mostlink - link page builder",
+        "url": "https://www.mostlink.co?utm_source=bitlionus",
+        "icon": ["fas", "link"],
+        "iconColor": "black"
+      }
+    }
+  ]
+}
