@@ -56,6 +56,9 @@ code {
 
 #hero-image-container {
   width: 200px;
+  /* A fixed-width block inside a header that the tagline makes much wider,
+     so it needs the auto margins to sit in the middle. */
+  margin: 0 auto;
 }
 
 .hero-image {
