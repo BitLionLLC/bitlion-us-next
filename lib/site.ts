@@ -21,7 +21,7 @@ export const SUPPORT_EMAIL = "grant@thebitlion.com";
 export const HEADLINE = "BitLion";
 
 export const TAGLINE =
-  "iPhone apps, browser extensions and web tools, built by a two-person shop in the United States.";
+  "iPhone apps, browser extensions and web tools, built by a one-person shop in the United States.";
 
 export const DESCRIPTION =
   "BitLion builds iPhone apps, Chrome extensions and web tools — SlowPulse, Budget Plant ID, Med Minder, Auto Dark Mode and Mostlink. Every product, download link and way to reach us, on one page.";
