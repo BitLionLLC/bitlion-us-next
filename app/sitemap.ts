@@ -6,11 +6,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: SITE_URL, lastModified, changeFrequency: "weekly", priority: 1 },
-    {
-      url: `${SITE_URL}/contact`,
-      lastModified,
-      changeFrequency: "yearly",
-      priority: 0.5,
-    },
   ];
 }

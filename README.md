@@ -8,9 +8,8 @@ App Router project. It replaces the create-react-app site in
 
 The CRA version shipped an empty `<div id="root">` and fetched `apps.json` from
 a `useEffect`, so a crawler that didn't run JavaScript saw no headline, no
-products and no way to get in touch. Everything is now rendered on the server:
-the headline, every offer, and the contact path are all in the first HTML
-response.
+products at all. Everything is now rendered on the server: the headline and
+every offer are in the first HTML response.
 
 ## Run it
 
@@ -27,16 +26,15 @@ npm run lint
 | Path | What it is |
 | --- | --- |
 | `app/page.tsx` | The link page. A Server Component — the catalog is resolved while the HTML is produced. |
-| `app/contact/page.tsx` | Contact page, linked from the footer of every route. |
 | `app/layout.tsx` | Site-wide metadata, the Organization JSON-LD, GTM and GA4. |
 | `app/robots.ts`, `app/sitemap.ts`, `app/manifest.ts` | Generated `/robots.txt`, `/sitemap.xml`, `/manifest.webmanifest`. |
-| `app/opengraph-image.tsx`, `app/contact/opengraph-image.tsx` | The share card, both re-exporting `lib/og-image.tsx`. |
+| `app/opengraph-image.tsx` | The share card, re-exporting `lib/og-image.tsx`. |
 | `app/apps.json/route.ts` | Serves `data/apps.json` at `/apps.json`, the path the product sites read. |
 | `lib/site.ts` | Every fact the site states about itself: origin, copy, support address, analytics IDs. |
 | `lib/catalog.ts` | Turns the manifest into the offers the page renders. |
 | `lib/icons.ts`, `components/Icon.tsx` | Font Awesome path data rendered as inline SVG, with no Font Awesome React runtime. |
 
-There are no Client Components. Nothing on either page needs JavaScript to
+There are no Client Components. Nothing on the page needs JavaScript to
 work — including the cards, where the row links to the product and the App
 Store badge links to the listing, using a stretched anchor rather than a click
 handler.

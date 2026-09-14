@@ -79,7 +79,6 @@ const organizationSchema = {
       "@type": "ContactPoint",
       contactType: "customer support",
       email: SUPPORT_EMAIL,
-      url: `${SITE_URL}/contact`,
       availableLanguage: ["English"],
     },
   ],

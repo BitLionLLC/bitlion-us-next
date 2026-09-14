@@ -174,21 +174,8 @@ code {
   vertical-align: middle;
 }
 
-.prose {
-  max-width: 34em;
-  margin: 0 auto 16px;
-  color: white;
-  line-height: 1.6;
-}
-
-.prose a,
 .site-footer a {
   color: white;
-}
-
-.contact-email {
-  font-weight: bold;
-  word-break: break-word;
 }
 
 .site-footer {
