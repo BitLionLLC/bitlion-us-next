@@ -16,7 +16,7 @@ export function GET() {
     headers: {
       "content-type": "application/json; charset=utf-8",
       "access-control-allow-origin": "*",
-      "cache-control": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+      "cache-control": "public, max-age=0, s-maxage=60, stale-while-revalidate=300",
     },
   });
 }
