@@ -12,9 +12,9 @@ import type { IconDefinition } from "@fortawesome/free-solid-svg-icons";
 import {
   faCartShopping,
   faDollarSign,
+  faFileCircleCheck,
   faHourglassHalf,
   faLeaf,
-  faLink,
   faMoon,
   faPills,
   faRocket,
@@ -24,9 +24,9 @@ import {
 const SOLID: Record<string, IconDefinition> = {
   "cart-shopping": faCartShopping,
   "dollar-sign": faDollarSign,
+  "file-circle-check": faFileCircleCheck,
   "hourglass-half": faHourglassHalf,
   leaf: faLeaf,
-  link: faLink,
   moon: faMoon,
   pills: faPills,
   rocket: faRocket,

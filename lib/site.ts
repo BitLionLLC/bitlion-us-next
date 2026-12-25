@@ -24,7 +24,7 @@ export const TAGLINE =
   "iPhone apps, browser extensions and web tools, built by a one-person shop in the United States.";
 
 export const DESCRIPTION =
-  "BitLion builds iPhone apps, Chrome extensions and web tools — SlowPulse, Budget Plant ID, Med Minder, Auto Dark Mode and Mostlink. Every product, download link and way to reach us, on one page.";
+  "BitLion builds iPhone apps, Chrome extensions and web tools — SlowPulse, Budget Plant ID, Med Minder, Auto Dark Mode and Unmangled. Every product, download link and way to reach us, on one page.";
 
 /** Google Tag Manager container, loaded from the root layout. */
 export const GTM_CONTAINER_ID = "GTM-TTTGGHKF";

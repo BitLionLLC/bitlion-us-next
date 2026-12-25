@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-09-13",
+  "updated": "2026-12-25",
   "developer": {
     "name": "BitLion, LLC",
     "url": "https://www.thebitlion.com",
@@ -130,23 +130,23 @@
   ],
   "saas": [
     {
-      "id": "mostlink",
-      "title": "Mostlink",
-      "tagline": "One link for everything you make",
-      "description": "Mostlink is a link page builder for creators and small businesses. Put every link you care about — shop, socials, videos, newsletter — on one fast, customizable page, and share it from every bio you have.",
-      "shortDescription": "Build a single link page for all your links, and share it from every bio.",
-      "icon": "/apps/icons/mostlink.png",
-      "category": "Marketing",
-      "websiteUrl": "https://www.mostlink.co",
-      "signupUrl": "https://www.mostlink.co",
-      "privacyUrl": "https://www.thebitlion.com/privacy",
-      "accentColor": "#2563EB",
+      "id": "unmangled",
+      "title": "Unmangled",
+      "tagline": "Fix your file without uploading it",
+      "description": "Unmangled repairs broken CSV, JSON, XML and EDI files right in your browser, with no upload and no account. Restore leading zeros, fix strange characters, remove duplicates, and merge or split big files — see what's wrong in plain English and preview the fix before you download.",
+      "shortDescription": "Repair broken CSV, JSON, XML and EDI files in your browser. Nothing is uploaded.",
+      "icon": "/apps/icons/unmangled.png",
+      "category": "Productivity",
+      "websiteUrl": "https://www.unmangled.com",
+      "signupUrl": "https://www.unmangled.com/pricing",
+      "privacyUrl": "https://www.unmangled.com/privacy",
+      "accentColor": "#0B5D3B",
       "comingSoon": false,
       "linkList": {
-        "label": "Mostlink - link page builder",
-        "url": "https://www.mostlink.co?utm_source=bitlionus",
-        "icon": ["fas", "link"],
-        "iconColor": "black"
+        "label": "Unmangled - fix broken data files without uploading them",
+        "url": "https://www.unmangled.com/?utm_source=bitlionus",
+        "icon": ["fas", "file-circle-check"],
+        "iconColor": "green"
       }
     }
   ]

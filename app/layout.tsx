@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "Budget Plant ID",
     "Med Minder",
     "Auto Dark Mode",
-    "Mostlink",
+    "Unmangled",
   ],
   alternates: { canonical: "/" },
   openGraph: {
