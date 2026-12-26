@@ -79,6 +79,30 @@
         "icon": ["fas", "pills"],
         "iconColor": "blue"
       }
+    },
+    {
+      "id": "luxury-therapy",
+      "title": "Luxury Therapy",
+      "tagline": "Buy everything. Own nothing. Feel better.",
+      "description": "Luxury Therapy is a fake shopping game. Spend a million imaginary dollars on supercars, castles and gigayachts, finance them on ridiculous terms, then track a pretend delivery that takes real time to arrive. Nothing ships, and none of the shopping costs real money.",
+      "shortDescription": "Fake retail therapy: buy supercars, castles and yachts with money that doesn't exist.",
+      "bundleId": "com.thebitlion.luxurytherapy",
+      "packageName": "com.thebitlion.luxurytherapy",
+      "icon": "/apps/icons/luxury-therapy.png",
+      "category": "Games",
+      "websiteUrl": "https://www.luxurytherapy.org",
+      "appStoreId": null,
+      "appStoreUrl": null,
+      "playStoreUrl": null,
+      "privacyUrl": "https://www.luxurytherapy.org/privacy",
+      "accentColor": "#D4AF37",
+      "comingSoon": true,
+      "linkList": {
+        "label": "Luxury Therapy - fake shopping, real relief",
+        "url": "https://www.luxurytherapy.org/?utm_source=bitlionus",
+        "icon": ["fas", "gem"],
+        "iconColor": "goldenrod"
+      }
     }
   ],
   "extensions": [
