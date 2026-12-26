@@ -8,8 +8,9 @@
  * render with no I/O and no chance of a blank list.
  *
  * A catalog entry only appears on this page when it carries a `linkList`
- * block. Shipped apps get an App Store badge in place of the icon; everything
- * else falls back to the Font Awesome icon named in that block.
+ * block. Shipped products get a badge per store listing (App Store, Chrome Web
+ * Store) in place of the icon; everything else falls back to the Font Awesome
+ * icon named in that block.
  */
 
 import catalog from "@/data/apps.json";
@@ -25,6 +26,8 @@ export type Offer = {
   comingSoon: boolean;
   /** Set when the product has shipped to the App Store. */
   appStoreUrl: string | null;
+  /** Set when the product has a live Chrome Web Store listing. */
+  chromeWebStoreUrl: string | null;
 };
 
 type LinkListBlock = {
@@ -46,6 +49,7 @@ type CatalogEntry = {
   tagline?: string;
   comingSoon?: boolean;
   appStoreUrl?: string | null;
+  chromeWebStoreUrl?: string | null;
   linkList?: LinkListBlock;
 };
 
@@ -62,6 +66,7 @@ const EXTRA_OFFERS: Offer[] = [
     iconColor: "green",
     comingSoon: false,
     appStoreUrl: null,
+    chromeWebStoreUrl: null,
   },
   {
     id: "etsy-shop",
@@ -71,6 +76,7 @@ const EXTRA_OFFERS: Offer[] = [
     iconColor: "blue",
     comingSoon: false,
     appStoreUrl: null,
+    chromeWebStoreUrl: null,
   },
   {
     id: "exit-velocity",
@@ -80,6 +86,7 @@ const EXTRA_OFFERS: Offer[] = [
     iconColor: "green",
     comingSoon: false,
     appStoreUrl: null,
+    chromeWebStoreUrl: null,
   },
   {
     id: "etsy-referral",
@@ -89,6 +96,7 @@ const EXTRA_OFFERS: Offer[] = [
     iconColor: "green",
     comingSoon: false,
     appStoreUrl: null,
+    chromeWebStoreUrl: null,
   },
 ];
 
@@ -105,8 +113,9 @@ function toOffer(entry: CatalogEntry): Offer | null {
     icon: lookupIcon(block.icon),
     iconColor: block.iconColor ?? "black",
     comingSoon,
-    // An unreleased app has no listing to send anyone to yet.
+    // An unreleased product has no listing to send anyone to yet.
     appStoreUrl: !comingSoon ? (entry.appStoreUrl ?? null) : null,
+    chromeWebStoreUrl: !comingSoon ? (entry.chromeWebStoreUrl ?? null) : null,
   };
 }
 

@@ -36,8 +36,8 @@ npm run lint
 
 There are no Client Components. Nothing on the page needs JavaScript to
 work — including the cards, where the row links to the product and the App
-Store badge links to the listing, using a stretched anchor rather than a click
-handler.
+Store and Add to Chrome badges link to the listings, using a stretched anchor
+rather than a click handler.
 
 ## The catalog
 

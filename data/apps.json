@@ -21,6 +21,7 @@
       "appStoreId": "6804510242",
       "appStoreUrl": "https://apps.apple.com/us/app/slowpulse/id6804510242",
       "playStoreUrl": null,
+      "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/slowpulse/bgmjkomjcaebnmhjebobakapkeblbaen",
       "privacyUrl": "https://www.thebitlion.com/privacy",
       "accentColor": "#22C55E",
       "comingSoon": false,
@@ -102,7 +103,7 @@
       "comingSoon": false,
       "linkList": {
         "label": "Auto Dark Mode Chrome extension",
-        "url": "https://chromewebstore.google.com/detail/auto-dark-mode/ececpikikiadgencgepkdkafekilbakj?authuser=1&hl=en&utm_source=bitlionus",
+        "url": "https://www.autodarkmode.com/?utm_source=bitlionus",
         "icon": ["fas", "moon"],
         "iconColor": "black"
       }
@@ -113,19 +114,19 @@
       "tagline": "A pause between the impulse and the tap",
       "description": "SlowPulse guards the sites you lose money and hours to. Every visit to one of them is interrupted by a single question first — what this purchase will solve, what's driving the order — and your answer is logged on your own machine, where the dashboard turns it into a streak and the money and time you kept.",
       "shortDescription": "One question in front of the sites that empty your cart and your evening.",
-      "extensionId": null,
+      "extensionId": "bgmjkomjcaebnmhjebobakapkeblbaen",
       "icon": "/apps/icons/slowpulse-extension.png",
       "category": "Productivity",
       "browsers": [
         "chrome"
       ],
       "websiteUrl": "https://www.slowpulse.app",
-      "chromeWebStoreUrl": null,
+      "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/slowpulse/bgmjkomjcaebnmhjebobakapkeblbaen",
       "firefoxAddonUrl": null,
       "edgeAddonUrl": null,
       "privacyUrl": "https://www.thebitlion.com/privacy",
       "accentColor": "#37B6FF",
-      "comingSoon": true
+      "comingSoon": false
     }
   ],
   "saas": [

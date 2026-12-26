@@ -124,7 +124,7 @@ code {
 }
 
 /* Stretches the title's link over the whole card, so the row stays one click
-   target while the App Store badge keeps its own separate link. */
+   target while the store badges keep their own separate links. */
 .single-link-a::after {
   content: "";
   position: absolute;
@@ -137,12 +137,18 @@ code {
   outline-offset: 2px;
 }
 
-/* Sits above the stretched link so the badge goes to the App Store instead. */
-.app-store-badge {
+.store-badges {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+/* Sits above the stretched link so the badge goes to the store instead. */
+.store-badge {
   position: relative;
   z-index: 1;
   display: flex;
-  flex-shrink: 0;
   line-height: 0;
 }
 
