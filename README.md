@@ -47,5 +47,11 @@ the individual product sites (autodarkmode.com and friends) read the rest of
 the catalog from at build time. Adding a product is an edit to that file; give
 it a `linkList` block for it to appear on this page.
 
+The iOS apps read the manifest live, so an edit reaches released versions
+without a review. Leave `chromeWebStoreUrl` null on `extensions` entries, or
+the apps show a button into the Chrome Web Store, which App Store review
+rejects. To get the badge on this page, put the link in the entry's
+`linkList` block instead; the apps ignore it.
+
 Product icons stay in `public/apps/icons/`, served at the same paths the
 manifest names.

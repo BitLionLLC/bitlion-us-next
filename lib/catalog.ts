@@ -33,6 +33,13 @@ export type Offer = {
 type LinkListBlock = {
   label?: string;
   url: string;
+  /**
+   * An extension's Chrome Web Store listing. It lives here, with the entry's
+   * own `chromeWebStoreUrl` left null, because released iOS apps read that
+   * field and would show a button into another vendor's store, which App
+   * Store review rejects. They ignore this block and open `websiteUrl`.
+   */
+  chromeWebStoreUrl?: string;
   icon?: IconName;
   iconColor?: string;
 };
@@ -115,7 +122,9 @@ function toOffer(entry: CatalogEntry): Offer | null {
     comingSoon,
     // An unreleased product has no listing to send anyone to yet.
     appStoreUrl: !comingSoon ? (entry.appStoreUrl ?? null) : null,
-    chromeWebStoreUrl: !comingSoon ? (entry.chromeWebStoreUrl ?? null) : null,
+    chromeWebStoreUrl: !comingSoon
+      ? (block.chromeWebStoreUrl ?? entry.chromeWebStoreUrl ?? null)
+      : null,
   };
 }
 

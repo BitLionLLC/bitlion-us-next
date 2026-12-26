@@ -95,7 +95,7 @@
         "chrome"
       ],
       "websiteUrl": "https://www.autodarkmode.com",
-      "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/auto-dark-mode/ececpikikiadgencgepkdkafekilbakj",
+      "chromeWebStoreUrl": null,
       "firefoxAddonUrl": null,
       "edgeAddonUrl": null,
       "privacyUrl": "https://www.thebitlion.com/privacy",
@@ -104,6 +104,7 @@
       "linkList": {
         "label": "Auto Dark Mode Chrome extension",
         "url": "https://www.autodarkmode.com/?utm_source=bitlionus",
+        "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/auto-dark-mode/ececpikikiadgencgepkdkafekilbakj",
         "icon": ["fas", "moon"],
         "iconColor": "black"
       }
@@ -121,7 +122,7 @@
         "chrome"
       ],
       "websiteUrl": "https://www.slowpulse.app",
-      "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/slowpulse/bgmjkomjcaebnmhjebobakapkeblbaen",
+      "chromeWebStoreUrl": null,
       "firefoxAddonUrl": null,
       "edgeAddonUrl": null,
       "privacyUrl": "https://www.thebitlion.com/privacy",
